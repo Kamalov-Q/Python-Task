@@ -1,0 +1,15 @@
+asgiref==3.11.1
+Django==6.0.2
+sqlparse==0.5.5
+
+✔ Exactly 8 word pairs
+✔ import random used
+✔ random.sample() used
+✔ while loop menu
+✔ .items() used
+✔ Returns to menu after options 1,2,3
+✔ Invalid input handled
+✔ Clean folder structure
+✔ Separate files
+✔ Best practices
+✔ Python3 compatible
